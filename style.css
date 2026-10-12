@@ -35,8 +35,10 @@ header img {
 
 /* Navigation */
 nav {
-  display: flex;
-  justify-content: center;
+ display: flex;
+  justify-content: space-around; /* spreads links evenly */
+  align-items: center;           /* vertically centers */
+  flex-wrap: wrap;               /* prevents overflow on small screens */
   background: #222;
 }
 
@@ -71,6 +73,13 @@ article {
   padding: 1rem;
   margin-bottom: 1rem;
   box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Skills section grid */
+#skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
 }
 
 /* Interests */
@@ -135,4 +144,40 @@ footer {
   background: #222;
   color: #ffcc00;
   margin-top: 2rem;
+}
+/* Base: Mobile (~375px) */
+body {
+  font-size: 16px;
+}
+
+/* Tablet (~768px) */
+@media (min-width: 768px) {
+  header h1 {
+    font-size: 3rem;
+  }
+
+  nav a {
+    padding: 1.2rem;
+  }
+
+  #skills {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns on tablet */
+  }
+}
+
+/* Desktop (~1280px) */
+@media (min-width: 1280px) {
+  main {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* main content + sidebar */
+    gap: 2rem;
+  }
+
+  aside {
+    margin-top: 0; /* sidebar sits beside main content */
+  }
+
+  #skills {
+    grid-template-columns: repeat(3, 1fr); /* 3 columns on desktop */
+  }
 }

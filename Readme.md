@@ -29,3 +29,15 @@ This process showed me how AI can support creativity while still requiring human
 - **Fix:** Updated alt text to be meaningful:  
   ```html
   <img src="Images/ashleigh.jpeg" alt="Portrait of Ashleigh smiling">
+
+## Responsive Notes
+
+- **Breakpoints tested:** Mobile (~375px), Tablet (~768px), Desktop (~1280px).
+- **Flexbox:** Used in the navigation bar (`nav`) with `justify-content`, `align-items`, and `flex-wrap` for spacing and alignment.
+- **Grid:** Applied to the skills section (`#skills`) using `grid-template-columns` with `auto-fit` for adaptive layouts.
+- **Media Queries:** Added in `style.css` to adjust font sizes, layout, and grid columns at tablet and desktop breakpoints.
+- **Tailwind Utilities:** 
+  - Header styled with gradient background, text sizing, and responsive image classes.
+  - Contact form styled with Tailwind classes for inputs, labels, and button.
+  - Responsive variant `md:flex-row` applied to the form so fields stack on mobile but align horizontally on tablets and larger screens.
+
